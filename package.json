@@ -28,7 +28,18 @@
     "indexnow",
     "ai-agents"
   ],
-  "author": "Lucas Correia",
+  "author": {
+    "name": "Lucas Correia",
+    "url": "https://github.com/lucascorrei4"
+  },
+  "homepage": "https://github.com/lucascorrei4/growth-mcp-suite#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lucascorrei4/growth-mcp-suite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lucascorrei4/growth-mcp-suite/issues"
+  },
   "engines": {
     "node": ">=20.0.0"
   },

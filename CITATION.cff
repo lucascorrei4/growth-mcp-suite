@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "growth-mcp-suite"
+message: "If you use these Growth & SEO MCP servers, please cite this repository using this metadata."
+type: software
+authors:
+  - family-names: Correia
+    given-names: Lucas
+    website: "https://github.com/lucascorrei4"
+repository-code: "https://github.com/lucascorrei4/growth-mcp-suite"
+url: "https://github.com/lucascorrei4/growth-mcp-suite"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - mcp
+  - model-context-protocol
+  - growth-engineering
+  - seo
+  - google-search-console
+  - google-analytics
+  - meta-ads
+  - microsoft-ads
+  - indexnow
+  - ai-agents
